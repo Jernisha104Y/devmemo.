@@ -70,12 +70,19 @@ The backup file contains an app name, schema version, export timestamp, and reco
 
 ## Screenshots
 
-Add screenshots here after running the app, for example:
+The screenshots below show the dashboard, bug-entry form, and debugging history. Place the corresponding image files in `docs/screenshots/` using these names so they render on GitHub:
 
-```text
-![Dashboard](docs/screenshots/dashboard.png)
-![History](docs/screenshots/history.png)
-```
+### Dashboard
+
+![DevMemo dashboard](docs/screenshots/dashboard.png)
+
+### Record a bug
+
+![DevMemo bug entry form](docs/screenshots/record-a-bug.png)
+
+### Debugging history
+
+![DevMemo debugging history](docs/screenshots/debugging-history.png)
 
 ## Future enhancements
 
